@@ -9,7 +9,7 @@ I'm interested in AI that gives clinicians and researchers their time back: mode
 | Project | What it does | Result so far |
 |---|---|---|
 | [**medllm-qlora-finetune**](https://github.com/abdelatifel/medllm-qlora-finetune) | QLoRA fine-tuning of a 1.5B LLM for biomedical question answering (PubMedQA) | accuracy **0.53 → 0.70**, macro-F1 **0.28 → 0.53**, in 22 min on one T4 GPU |
-| [**dna-lm-genomic-classification**](https://github.com/abdelatifel/dna-lm-genomic-classification) | DNA language models vs. k-mer and CNN baselines for promoters, splice sites and enhancers, plus attribution maps | k-mer features fail on splice sites (MCC 0.16); a position-aware CNN beats them on promoters (0.79 vs 0.67) |
+| [**dna-lm-genomic-classification**](https://github.com/abdelatifel/dna-lm-genomic-classification) | DNA language models vs. k-mer and CNN baselines for promoters, splice sites and enhancers, plus attribution maps | k-mer features fail on splice sites (MCC 0.16); a position-aware CNN triples that to **0.51** and wins on all 4 tasks |
 | [**medreason-rl-grpo**](https://github.com/abdelatifel/medreason-rl-grpo) | SFT vs. DPO vs. GRPO with verifiable rewards for medical multiple-choice reasoning | pipeline and unit-tested reward functions ready, experiments in progress |
 | [**variant-rag-assistant**](https://github.com/abdelatifel/variant-rag-assistant) | Retrieval-grounded variant summaries from ClinVar, gnomAD and PubMed with a local LLM | leakage-free evaluation design with automatic citation checks |
 
