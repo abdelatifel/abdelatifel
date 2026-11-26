@@ -1,6 +1,6 @@
 ## Hi, I'm Abdellatif 👋
 
-Software engineer (B.Eng.) and Computational Linguistics student at the **University of Tübingen**, working on **large language models for medicine and genomics**.
+Software engineer with a **B.Eng. in Software Engineering from Zhengzhou University** (2026), now studying Computational Linguistics at the **University of Tübingen** and working on **large language models for medicine and genomics**.
 
 I'm interested in AI that gives clinicians and researchers their time back: models that read the literature, interpret genomic data and explain their answers with sources, while running where patient data stays safe.
 
@@ -12,6 +12,23 @@ I'm interested in AI that gives clinicians and researchers their time back: mode
 | [**dna-lm-genomic-classification**](https://github.com/abdelatifel/dna-lm-genomic-classification) | DNA language models vs. k-mer and CNN baselines for promoters, splice sites and enhancers, plus attribution maps | k-mer features fail on splice sites (MCC 0.16); a position-aware CNN beats them on promoters (0.79 vs 0.67) |
 | [**medreason-rl-grpo**](https://github.com/abdelatifel/medreason-rl-grpo) | SFT vs. DPO vs. GRPO with verifiable rewards for medical multiple-choice reasoning | pipeline and unit-tested reward functions ready, experiments in progress |
 | [**variant-rag-assistant**](https://github.com/abdelatifel/variant-rag-assistant) | Retrieval-grounded variant summaries from ClinVar, gnomAD and PubMed with a local LLM | leakage-free evaluation design with automatic citation checks |
+
+### 🎓 Education
+
+- **B.A. Computational Linguistics**, University of Tübingen, Germany · *Oct 2026 – present*
+- **B.Eng. Software Engineering**, Zhengzhou University, China · *2022 – 2026, graduated*
+  4-year program taught in English. Thesis: *Design and Implementation of an Intelligent Tower Defense System Using AI Algorithms in Unity*
+
+### 💼 Experience
+
+- **Programming Intern**, Twilight Sonata Studio, Malaysia (remote) · *Jul – Oct 2026*
+  Gameplay systems, features and debugging in Unity/C# with the studio's development team
+- **Backend Development Intern**, LumexArt Studio · *Jun – Aug 2026*
+  Server-side features in C# / ASP.NET Core, APIs and MySQL for a client SaaS platform
+
+### 🎮 Game development
+
+Before moving into AI for medicine, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a [tower defense game](https://github.com/abdelatifel/Castle_clash), and a [time-boxed FPS prototype](https://github.com/abdelatifel/trail-game).
 
 ### 🛠️ Tools I work with
 
