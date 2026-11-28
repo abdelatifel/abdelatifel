@@ -1,10 +1,10 @@
 ## Hi, I'm Abdellatif 👋
 
-Software engineer with a **B.Eng. in Software Engineering from Zhengzhou University** (2026), now studying Computational Linguistics at the **University of Tübingen** and working on **large language models for medicine and genomics**.
+**AI engineer** passionate about building artificial intelligence that makes a real difference in healthcare. I hold a **B.Eng. in Software Engineering from Zhengzhou University** (2026) and I'm now at the **University of Tübingen**, working on **medical AI projects** with large language models.
 
-I'm interested in AI that gives clinicians and researchers their time back: models that read the literature, interpret genomic data and explain their answers with sources, while running where patient data stays safe.
+I love the whole AI stack: fine-tuning LLMs, reinforcement learning for reasoning, retrieval-augmented generation and careful evaluation. My goal is AI that gives clinicians and researchers their time back, explains its answers with sources, and runs where patient data stays safe.
 
-### 🔬 Featured projects
+### 🤖 Featured AI projects
 
 | Project | What it does | Result so far |
 |---|---|---|
@@ -28,13 +28,13 @@ I'm interested in AI that gives clinicians and researchers their time back: mode
 
 ### 🎮 Game development
 
-Before moving into AI for medicine, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a [tower defense game](https://github.com/abdelatifel/Castle_clash), and a [time-boxed FPS prototype](https://github.com/abdelatifel/trail-game).
+Before focusing on AI, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a [tower defense game](https://github.com/abdelatifel/Castle_clash), and a [time-boxed FPS prototype](https://github.com/abdelatifel/trail-game).
 
 ### 🛠️ Tools I work with
 
 **ML & LLMs:** Python · PyTorch · Hugging Face (Transformers, PEFT, TRL, Datasets) · TensorFlow · scikit-learn · NumPy · Pandas
 **Methods:** LoRA / QLoRA · GRPO / DPO · retrieval-augmented generation · evaluation design · interpretability
-**Biomedical data:** ClinVar · gnomAD · PubMed / NCBI E-utilities · genomic sequence benchmarks
+**Medical data:** PubMed / NCBI · clinical and biomedical benchmarks · public medical databases
 **Engineering:** C++ · C# · Java · SQL · JavaScript · ASP.NET Core · Node.js · React · Git · Linux · Unity
 
 ### 🌍 Languages
