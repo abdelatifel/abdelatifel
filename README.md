@@ -1,10 +1,10 @@
 ## Hi, I'm Abdellatif 👋
 
-**AI engineer** passionate about building artificial intelligence that makes a real difference in healthcare. I hold a **B.Eng. in Software Engineering from Zhengzhou University** (2026) and I'm now at the **University of Tübingen**, working on **medical AI projects** with large language models.
+I'm a **Machine Learning & AI engineer** who loves building intelligent systems, from training and fine-tuning models to turning them into real, working products. I hold a **B.Eng. in Software Engineering from Zhengzhou University** (2026) and I'm continuing my studies at the **University of Tübingen**.
 
-I love the whole AI stack: fine-tuning LLMs, reinforcement learning for reasoning, retrieval-augmented generation and careful evaluation. My goal is AI that gives clinicians and researchers their time back, explains its answers with sources, and runs where patient data stays safe.
+Currently, I'm working on **medical AI projects**.
 
-### 🤖 Featured AI projects
+### 🤖 Featured projects
 
 | Project | What it does | Result so far |
 |---|---|---|
