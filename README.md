@@ -12,7 +12,7 @@ Currently, I'm working on **medical AI projects**.
 | [**llm-text-to-json**](https://github.com/abdelatifel/llm-text-to-json) | Teaching a small LLM to turn text into structured JSON: prompting vs. QLoRA fine-tuning vs. GRPO reinforcement learning | training run in progress |
 | [**pet-breed-classifier**](https://github.com/abdelatifel/pet-breed-classifier) | Fine-tuned ResNet-50 for 37 cat and dog breeds, with Grad-CAM written from scratch | **93.0%** top-1 accuracy, **99.5%** top-5 |
 | [**customer-churn-ml**](https://github.com/abdelatifel/customer-churn-ml) | Churn prediction comparing logistic regression, random forest and XGBoost, explained with SHAP | **0.845** ROC-AUC; top 20% riskiest customers include half of all churners |
-| [**chat-with-docs**](https://github.com/abdelatifel/chat-with-docs) | Upload a PDF, ask questions, get answers with page citations (RAG with an open LLM + Gradio) | Gradio app with a one-click Colab notebook |
+| [**chat-with-docs**](https://github.com/abdelatifel/chat-with-docs) | Upload a PDF, ask questions, get answers with page citations (RAG with an open LLM + Gradio) | tested on a 48-page PDF: 3/3 questions right, and says "not found" instead of guessing |
 
 ### Education
 
