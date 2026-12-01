@@ -2,8 +2,6 @@
 
 I'm a **Machine Learning & AI engineer** who loves building intelligent systems, from training and fine-tuning models to turning them into real, working products. I hold a **B.Eng. in Software Engineering from Zhengzhou University** (2026) and I'm continuing my studies at the **University of Tübingen**.
 
-Currently, I'm working on **medical AI projects**.
-
 ### Featured projects
 
 | Project | What it does | Result |
