@@ -29,7 +29,7 @@ Currently, I'm working on **medical AI projects**.
 
 ### Game development
 
-Before focusing on AI, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a tower defense game, and a time-boxed FPS prototype.
+Before focusing on AI, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a [tower defense game](https://github.com/abdelatifel/Castle_clash), and a time-boxed FPS prototype.
 
 ### Tools I work with
 
