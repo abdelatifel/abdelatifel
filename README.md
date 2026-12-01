@@ -4,7 +4,7 @@ I'm a **Machine Learning & AI engineer** who loves building intelligent systems,
 
 Currently, I'm working on **medical AI projects**.
 
-### 🤖 Featured projects
+### Featured projects
 
 | Project | What it does | Result |
 |---|---|---|
@@ -14,34 +14,34 @@ Currently, I'm working on **medical AI projects**.
 | [**customer-churn-ml**](https://github.com/abdelatifel/customer-churn-ml) | Churn prediction comparing logistic regression, random forest and XGBoost, explained with SHAP | **0.845** ROC-AUC; top 20% riskiest customers include half of all churners |
 | [**chat-with-docs**](https://github.com/abdelatifel/chat-with-docs) | Upload a PDF, ask questions, get answers with page citations (RAG with an open LLM + Gradio) | Gradio app with a one-click Colab notebook |
 
-### 🎓 Education
+### Education
 
 - **B.A. Computational Linguistics**, University of Tübingen, Germany · *Oct 2026 – present*
 - **B.Eng. Software Engineering**, Zhengzhou University, China · *2022 – 2026, graduated*
   4-year program taught in English. Thesis: *Design and Implementation of an Intelligent Tower Defense System Using AI Algorithms in Unity*
 
-### 💼 Experience
+### Experience
 
 - **Programming Intern**, Twilight Sonata Studio, Malaysia (remote) · *Jul – Oct 2026*
   Gameplay systems, features and debugging in Unity/C# with the studio's development team
 - **Backend Development Intern**, LumexArt Studio · *Jun – Aug 2026*
   Server-side features in C# / ASP.NET Core, APIs and MySQL for a client SaaS platform
 
-### 🎮 Game development
+### Game development
 
 Before focusing on AI, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a tower defense game, and a time-boxed FPS prototype.
 
-### 🛠️ Tools I work with
+### Tools I work with
 
 **ML & LLMs:** Python · PyTorch · Hugging Face (Transformers, PEFT, TRL, Datasets) · TensorFlow · scikit-learn · NumPy · Pandas
 **Methods:** LoRA / QLoRA · GRPO / DPO · retrieval-augmented generation · evaluation design · interpretability
 **Medical data:** PubMed / NCBI · clinical and biomedical benchmarks · public medical databases
 **Engineering:** C++ · C# · Java · SQL · JavaScript · ASP.NET Core · Node.js · React · Git · Linux · Unity
 
-### 🌍 Languages
+### Languages
 
 Arabic (native) · English (fluent) · French · Chinese · German (learning)
 
-### 📫 Contact
+### Contact
 
-📧 abdelatifelalami5@gmail.com · 📍 Tübingen, Germany
+abdelatifelalami5@gmail.com · Tübingen, Germany
