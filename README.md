@@ -6,12 +6,13 @@ Currently, I'm working on **medical AI projects**.
 
 ### 🤖 Featured projects
 
-| Project | What it does | Result so far |
+| Project | What it does | Result |
 |---|---|---|
 | [**medllm-qlora-finetune**](https://github.com/abdelatifel/medllm-qlora-finetune) | QLoRA fine-tuning of a 1.5B LLM for biomedical question answering (PubMedQA) | accuracy **0.53 → 0.70**, macro-F1 **0.28 → 0.53**, in 22 min on one T4 GPU |
-| [**dna-lm-genomic-classification**](https://github.com/abdelatifel/dna-lm-genomic-classification) | DNA language models vs. k-mer and CNN baselines for promoters, splice sites and enhancers, plus attribution maps | k-mer features fail on splice sites (MCC 0.16); a position-aware CNN triples that to **0.51** and wins on all 4 tasks |
-| [**medreason-rl-grpo**](https://github.com/abdelatifel/medreason-rl-grpo) | SFT vs. DPO vs. GRPO with verifiable rewards for medical multiple-choice reasoning | pipeline and unit-tested reward functions ready, experiments in progress |
-| [**variant-rag-assistant**](https://github.com/abdelatifel/variant-rag-assistant) | Retrieval-grounded variant summaries from ClinVar, gnomAD and PubMed with a local LLM | leakage-free evaluation design with automatic citation checks |
+| [**llm-text-to-json**](https://github.com/abdelatifel/llm-text-to-json) | Teaching a small LLM to turn text into structured JSON: prompting vs. QLoRA fine-tuning vs. GRPO reinforcement learning | training run in progress |
+| [**pet-breed-classifier**](https://github.com/abdelatifel/pet-breed-classifier) | Fine-tuned ResNet-50 for 37 cat and dog breeds, with Grad-CAM written from scratch | **93.0%** top-1 accuracy, **99.5%** top-5 |
+| [**customer-churn-ml**](https://github.com/abdelatifel/customer-churn-ml) | Churn prediction comparing logistic regression, random forest and XGBoost, explained with SHAP | **0.845** ROC-AUC; top 20% riskiest customers include half of all churners |
+| [**chat-with-docs**](https://github.com/abdelatifel/chat-with-docs) | Upload a PDF, ask questions, get answers with page citations (RAG with an open LLM + Gradio) | working app, runs on a free Colab GPU |
 
 ### 🎓 Education
 
@@ -28,7 +29,7 @@ Currently, I'm working on **medical AI projects**.
 
 ### 🎮 Game development
 
-Before focusing on AI, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a [tower defense game](https://github.com/abdelatifel/Castle_clash), and a [time-boxed FPS prototype](https://github.com/abdelatifel/trail-game).
+Before focusing on AI, I built games in Unity/C#: a [first-person survival shooter](https://github.com/abdelatifel/FPS) with a fading-torch light mechanic and zombie AI, a tower defense game, and a time-boxed FPS prototype.
 
 ### 🛠️ Tools I work with
 
