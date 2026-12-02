@@ -7,7 +7,7 @@ I'm a **Machine Learning & AI engineer** who loves building intelligent systems,
 | Project | What it does | Result |
 |---|---|---|
 | [**medllm-qlora-finetune**](https://github.com/abdelatifel/medllm-qlora-finetune) | QLoRA fine-tuning of a 1.5B LLM for biomedical question answering (PubMedQA) | accuracy **0.53 → 0.70**, macro-F1 **0.28 → 0.53**, in 22 min on one T4 GPU |
-| [**llm-text-to-json**](https://github.com/abdelatifel/llm-text-to-json) | Teaching a small LLM to turn text into structured JSON: prompting vs. QLoRA fine-tuning vs. GRPO reinforcement learning | training run in progress |
+| [**llm-text-to-json**](https://github.com/abdelatifel/llm-text-to-json) | Teaching a small LLM to turn text into structured JSON: prompting vs. QLoRA fine-tuning vs. GRPO reinforcement learning | fine-tuning raised valid JSON from 49.5% to 99.9% and entity F1 from 0.19 to 0.66 |
 | [**pet-breed-classifier**](https://github.com/abdelatifel/pet-breed-classifier) | Fine-tuned ResNet-50 for 37 cat and dog breeds, with Grad-CAM written from scratch | **93.0%** top-1 accuracy, **99.5%** top-5 |
 | [**customer-churn-ml**](https://github.com/abdelatifel/customer-churn-ml) | Churn prediction comparing logistic regression, random forest and XGBoost, explained with SHAP | **0.845** ROC-AUC; top 20% riskiest customers include half of all churners |
 | [**chat-with-docs**](https://github.com/abdelatifel/chat-with-docs) | Upload a PDF, ask questions, get answers with page citations (RAG with an open LLM + Gradio) | tested on a 48-page PDF: 3/3 questions right, and says "not found" instead of guessing |
