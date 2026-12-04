@@ -32,7 +32,6 @@ Before focusing on AI, I built games in Unity/C#: a [first-person survival shoot
 
 **ML & LLMs:** Python · PyTorch · Hugging Face (Transformers, PEFT, TRL, Datasets) · TensorFlow · scikit-learn · NumPy · Pandas
 **Methods:** LoRA / QLoRA · GRPO / DPO · retrieval-augmented generation · evaluation design · interpretability
-**Medical data:** PubMed / NCBI · clinical and biomedical benchmarks · public medical databases
 **Engineering:** C++ · C# · Java · SQL · JavaScript · ASP.NET Core · Node.js · React · Git · Linux · Unity
 
 ### Languages
