@@ -13,7 +13,7 @@ I'm a **Machine Learning & AI engineer** who loves building intelligent systems,
 
 ### Education
 
-- **B.A. Computational Linguistics**, University of Tübingen, Germany · *Oct 2026 – present*
+- **M.A. Computational Linguistics**, University of Tübingen, Germany · *Oct 2026 – present*
 - **B.Eng. Software Engineering**, Zhengzhou University, China · *2022 – 2026, graduated*
   4-year program taught in English. Thesis: *Design and Implementation of an Intelligent Tower Defense System Using AI Algorithms in Unity*
 
